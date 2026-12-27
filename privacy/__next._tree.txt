@@ -1,0 +1,6 @@
+:HL["./_next/static/chunks/3m14r7ea0twgl.css","style"]
+:HL["./fonts/cormorant-cyrillic.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
+:HL["./fonts/intertight-cyrillic.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"privacy","h":64,"c":"$Q2"}]]
+0:{"b":"KGLDL6tPZw4y-B7pQbPrC","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

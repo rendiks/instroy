@@ -1,0 +1,26 @@
+2:"$Sreact.fragment"
+3:"./_next/static/chunks/3b61xzdvthezf.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+a:"./_next/static/chunks/2-ue40fbvxqhl.js"
+b:I[22016,["$3","$a"],""]
+c:I[97367,["$3"],"OutletBoundary"]
+d:"$Sreact.suspense"
+10:"ViewportBoundary"
+11:I[97367,["$3"],"$10"]
+12:"MetadataBoundary"
+13:I[97367,["$3"],"$12"]
+14:I[27201,["$3"],"IconMark"]
+7:X
+7:C
+8:X
+9:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","section",null,{"className":"nf","aria-labelledby":"nf-title","children":[["$","span",null,{"className":"index-num","children":"404"}],["$","h1",null,{"className":"nf__title","id":"nf-title","children":"Такой страницы нет"}],["$","p",null,{"className":"nf__text","children":["Возможно, ссылка устарела или в адресе опечатка. Вернитесь на главную — там пакеты ремонта, проекты и контакты. Или позвоните нам: ","+7 922 744 0434","."]}],["$","div",null,{"className":"nf__actions","children":[["$","$Lb",null,{"className":"nf__btn","href":"./","children":["На главную ",["$","span",null,{"aria-hidden":"true","children":"→"}]]}],["$","a",null,{"className":"text-link","href":"tel:+79227440434","children":"+7 922 744 0434"}]]}]]}],[["$","script","script-0",{"src":"./_next/static/chunks/2-ue40fbvxqhl.js","async":true}]],["$","$Lc",null,{"children":["$","$d",null,{"name":"Next.MetadataOutlet","children":"$@e"}]}]]}],"p":"$@f","v":null,"s":"$8"}}]]
+1:[["children",{"s":"/_not-found","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L11",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#ffffff"}]]}],["$","$L13",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Страница не найдена — INSTROY"}],["$","meta","1",{"name":"description","content":"Ремонт квартир под ключ в Тюмени: дизайн-проект, материалы, фиксированная смета и гарантия 3 года. Пакеты от 24 000 ₽/м². 100+ объектов с 2021 года."}],["$","link","2",{"rel":"manifest","href":"./manifest.webmanifest"}],["$","meta","3",{"name":"keywords","content":"ремонт квартир в Тюмени,ремонт квартир под ключ,комплексный ремонт квартир,ремонт с материалами,дизайнерский ремонт,ремонт квартиры стоимость за м²,гарантия 3 года,INSTROY"}],["$","meta","4",{"name":"robots","content":"noindex, follow"}],["$","link","5",{"rel":"canonical","href":"https://instroy.ru/"}],["$","meta","6",{"property":"og:title","content":"Ремонт квартир под ключ в Тюмени — INSTROY"}],["$","meta","7",{"property":"og:description","content":"Три пакета от 24 000 ₽/м²: дизайн-проект, материалы, фиксированная смета и гарантия 3 года."}],["$","meta","8",{"property":"og:url","content":"https://instroy.ru/"}],["$","meta","9",{"property":"og:site_name","content":"INSTROY"}],["$","meta","10",{"property":"og:locale","content":"ru_RU"}],["$","meta","11",{"property":"og:image","content":"https://instroy.ru/images/og-default.jpg"}],["$","meta","12",{"property":"og:image:width","content":"1200"}],["$","meta","13",{"property":"og:image:height","content":"630"}],["$","meta","14",{"property":"og:image:alt","content":"INSTROY — ремонт квартир под ключ в Тюмени"}],["$","meta","15",{"property":"og:type","content":"website"}],["$","meta","16",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","17",{"name":"twitter:title","content":"Ремонт квартир под ключ в Тюмени — INSTROY"}],["$","meta","18",{"name":"twitter:description","content":"Три пакета от 24 000 ₽/м². Дизайн-проект, материалы, фиксированная смета, гарантия 3 года."}],["$","meta","19",{"name":"twitter:image","content":"https://instroy.ru/images/og-default.jpg"}],["$","link","20",{"rel":"icon","href":"./favicon.svg","type":"image/svg+xml"}],["$","link","21",{"rel":"icon","href":"./favicon.ico","sizes":"32x32"}],["$","link","22",{"rel":"apple-touch-icon","href":"./favicon.ico"}],["$","$L14","23",{}]]}]}],null]}],null]}],"p":"$@15","v":null,"s":"$8"}},"u":"$@16","b":"KGLDL6tPZw4y-B7pQbPrC"}
+e:null
+16:true
+8:300
+8:C
+6:"$undefined"
+15:"$undefined"
+f:"$undefined"
